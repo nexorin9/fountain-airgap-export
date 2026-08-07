@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-08-06T23:56:00.713Z",
+  "runs": [
+    {
+      "path": "sequential",
+      "payloadSize": 524288,
+      "blockLen": 1024,
+      "totalFrames": 512,
+      "framesSent": 512,
+      "framesReceived": 440,
+      "dropRate": 0.15,
+      "recoveryRate": 0.8594,
+      "recoveredBytes": 450560,
+      "elapsedMs": 0.217,
+      "complete": false,
+      "hashMismatch": 1
+    },
+    {
+      "path": "fountain",
+      "payloadSize": 524288,
+      "blockLen": 1024,
+      "totalFrames": 512,
+      "framesSent": 877,
+      "framesReceived": 745,
+      "dropRate": 0.15,
+      "recoveryRate": 1,
+      "recoveredBytes": 524288,
+      "elapsedMs": 8.097,
+      "complete": true,
+      "hashMismatch": 0
+    },
+    {
+      "path": "sequential",
+      "payloadSize": 524288,
+      "blockLen": 1024,
+      "totalFrames": 512,
+      "framesSent": 512,
+      "framesReceived": 367,
+      "dropRate": 0.3,
+      "recoveryRate": 0.7168,
+      "recoveredBytes": 375808,
+      "elapsedMs": 0.118,
+      "complete": false,
+      "hashMismatch": 1
+    },
+    {
+      "path": "fountain",
+      "payloadSize": 524288,
+      "blockLen": 1024,
+      "totalFrames": 512,
+      "framesSent": 1057,
+      "framesReceived": 750,
+      "dropRate": 0.3,
+      "recoveryRate": 1,
+      "recoveredBytes": 524288,
+      "elapsedMs": 8.842,
+      "complete": true,
+      "hashMismatch": 0
+    }
+  ]
+}

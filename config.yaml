@@ -1,0 +1,27 @@
+# fountain-airgap-export · 默认配置
+# scripts/serve.mjs 会先读取 config.yaml 作为默认，再用环境变量覆盖同名键
+# YAML 与 .env.example 字段保持一一对应，便于运维在两种姿势下编辑
+
+server:
+  port: 8443
+  https:
+    # 不填 key/cert 则服务回退 HTTP；生产请使用院内 CA 或 openssl 自签证书
+    key: ""
+    cert: ""
+
+paths:
+  samples_dir: public/samples
+  template_dir: src/evidence/templates
+  # serve.mjs 暴露 src/app/dist（如 npm run build 已运行）；缺则提示「请先 npm run build」
+  dist_dir: src/app/dist
+
+limits:
+  max_block_len: 255
+  max_fps: 30
+  max_payload_bytes: 2097152
+  drop_tolerance: 0.30
+
+probes:
+  # /ready 仅在 samples_dir 同时存在至少 1 个 .bin 与 1 个 .manifest.json 时返回 200
+  require_sample_bin: true
+  require_sample_manifest: true

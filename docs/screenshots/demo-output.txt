@@ -1,0 +1,55 @@
+fountain-airgap-export · 端到端演示输出
+generated_at: 2026-08-06T23:59:40.822Z
+
+--- 1. 脱敏样本 ---
+sample:      /Users/kamini/Desktop/RUN/Agent-GIT/projects/round_041_20260807_051026/fountain-airgap-export/public/samples/list-512k.bin
+manifest:    /Users/kamini/Desktop/RUN/Agent-GIT/projects/round_041_20260807_051026/fountain-airgap-export/public/samples/list-512k.manifest.json
+payloadSize: 524288 bytes
+manifest.payloadFNV: 0x3a35b8ae
+
+--- 2. 编码参数 ---
+blockLen:  256
+K:         2048
+totalLen:  524288
+frames:    3175
+sessionId: 17
+
+--- 3. 链路干扰 ---
+dropRate:    0.25
+disorderRate:0.05
+dupRate:     0.02
+dropped:     767
+arrived:     2408
+
+--- 4. 解码结果 ---
+framesNew:    2408
+framesDup:    108
+reordered:    2386
+recovered:    524288 bytes
+expected:     524288 bytes
+byte-equal:   true
+
+--- 5. 完整性闸门 ---
+recoveredFNV: 0x3a35b8ae
+manifestFNV:  0x3a35b8ae
+hashMatched:  true
+hashMismatch: 0
+
+--- 6. 状态机 ---
+finalState:   signed
+signedBy:     reviewer@example.org
+
+--- 7. 审计包 ---
+payload_sha256: 6a0391f44bb31a4be5f764f20224056fbedea13084cf1c834954bf0625ee9836
+payload_fnv1a:  0x3a35b8ae
+peel_steps:     0
+audit_json:     docs/screenshots/audit/audit-session17.json
+audit_zip:      docs/screenshots/audit/audit-17.zip
+
+--- 8. 验收结论 ---
+recovery_rate:  1.00
+hash_mismatch:  0
+byte-equal:     true
+final_state:    signed
+
+注：所有数据均为脱敏样例（<EXAMPLE_EVIDENCE> / 类目占位），不包含真实住院号 / 处方号 / 患者姓名。

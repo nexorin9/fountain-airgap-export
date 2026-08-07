@@ -1,0 +1,46 @@
+{
+  "name": "fountain-airgap-export",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fountain 编码单向证据导出器：飞检 / 等级评审隔离网下的脱敏证据离线交付",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest --run",
+    "test:golden": "vitest --run --project golden",
+    "test:unit": "vitest --run --project unit",
+    "bench": "vitest --run --project bench",
+    "bench:aggregate": "node scripts/aggregate-bench.mjs",
+    "demo": "bash scripts/demo.sh",
+    "smoke": "bash scripts/smoke.sh",
+    "serve": "node scripts/serve.mjs",
+    "fixtures": "node scripts/generate-fixtures.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3",
+    "idb": "^8.0.0",
+    "fflate": "^0.8.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vitest": "^2.0.5",
+    "@vitest/coverage-v8": "^2.0.5",
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/jest-dom": "^6.4.6",
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^24.1.0"
+  }
+}

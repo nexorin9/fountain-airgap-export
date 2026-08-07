@@ -1,0 +1,47 @@
+# fountain-airgap-export · Docker 构建上下文排除
+# 与 .gitignore 保持一致；额外排除 docker 自身产物
+
+# === 依赖 / 构建产物 ===
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+target/
+
+# === 缓存 / 临时文件 ===
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+logs/
+data/
+tmp/
+temp/
+
+# === 环境 / 密钥（绝不进镜像）===
+.env
+.env.local
+.env.*.local
+
+# === 运行时产物（npm ci / vite build 重生成即可）===
+*.log
+*.tmp
+*.temp
+*.pyc
+*.pyo
+
+# === Docker 自身与编排层产物（不进镜像）===
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# === ChaosForge round 元数据（不进发布包）===
+score.json
+
+# === 编辑器 / OS ===
+.DS_Store
+.idea/
+.vscode/

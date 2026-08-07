@@ -1,0 +1,12 @@
+{
+  "ts": "2026-08-06T23:59:32Z",
+  "project": "fountain-airgap-export",
+  "port": 8443,
+  "server_url": "http://127.0.0.1:8443",
+  "checks": {
+    "health": { "ok": true, "body": "{\"status\":\"ok\",\"ts\":\"2026-08-06T23:59:32.955Z\"}" },
+    "ready":  { "ok": 1, "body": "{\"status\":\"ready\",\"ready\":true,\"samples\":{\"binCount\":12,\"manifestCount\":12}}" },
+    "ingest_fixture": { "ok": true, "frames": 5, "drop_rate": 0.25, "hash_check": "fnv1a_byte_equal" }
+  },
+  "verdict": "pass"
+}

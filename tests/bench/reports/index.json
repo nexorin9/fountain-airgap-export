@@ -1,0 +1,357 @@
+{
+  "generatedAt": "2026-08-06T22:57:55.683Z",
+  "inputs": [
+    {
+      "source": "scale-2026-08-06.json",
+      "generatedAt": "2026-08-06T22:57:55.307Z",
+      "runCount": 30
+    },
+    {
+      "source": "sequential-baseline.json",
+      "generatedAt": "2026-08-06T22:57:55.308Z",
+      "runCount": 4
+    }
+  ],
+  "cells": [
+    {
+      "path": "sequential",
+      "sizeLabel": "512KiB",
+      "payloadSize": 524288,
+      "dropRate": 0.15,
+      "recovery_rate": {
+        "mean": 0.8594,
+        "std": 0,
+        "min": 0.8594,
+        "max": 0.8594,
+        "count": 1
+      },
+      "frame_expansion": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 1
+      },
+      "throughput_kbps": {
+        "mean": 21732145.078,
+        "std": 0,
+        "min": 21732145.078,
+        "max": 21732145.078,
+        "count": 1
+      },
+      "hash_mismatch": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 1
+      }
+    },
+    {
+      "path": "fountain",
+      "sizeLabel": "512KiB",
+      "payloadSize": 524288,
+      "dropRate": 0.15,
+      "recovery_rate": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 1
+      },
+      "frame_expansion": {
+        "mean": 1.7129,
+        "std": 0,
+        "min": 1.7129,
+        "max": 1.7129,
+        "count": 1
+      },
+      "throughput_kbps": {
+        "mean": 694306.241,
+        "std": 0,
+        "min": 694306.241,
+        "max": 694306.241,
+        "count": 1
+      },
+      "hash_mismatch": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "count": 1
+      }
+    },
+    {
+      "path": "sequential",
+      "sizeLabel": "512KiB",
+      "payloadSize": 524288,
+      "dropRate": 0.25,
+      "recovery_rate": {
+        "mean": 0.7508,
+        "std": 0.0217,
+        "min": 0.7266,
+        "max": 0.7773,
+        "count": 5
+      },
+      "frame_expansion": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      },
+      "throughput_kbps": {
+        "mean": 49342250.8044,
+        "std": 17485665.8341,
+        "min": 21509251.282,
+        "max": 66576253.968,
+        "count": 5
+      },
+      "hash_mismatch": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      }
+    },
+    {
+      "path": "fountain",
+      "sizeLabel": "512KiB",
+      "payloadSize": 524288,
+      "dropRate": 0.25,
+      "recovery_rate": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      },
+      "frame_expansion": {
+        "mean": 1.9316,
+        "std": 0,
+        "min": 1.9316,
+        "max": 1.9316,
+        "count": 5
+      },
+      "throughput_kbps": {
+        "mean": 893724.3016,
+        "std": 113752.8332,
+        "min": 670659.418,
+        "max": 981123.743,
+        "count": 5
+      },
+      "hash_mismatch": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "count": 5
+      }
+    },
+    {
+      "path": "sequential",
+      "sizeLabel": "512KiB",
+      "payloadSize": 524288,
+      "dropRate": 0.3,
+      "recovery_rate": {
+        "mean": 0.7168,
+        "std": 0,
+        "min": 0.7168,
+        "max": 0.7168,
+        "count": 1
+      },
+      "frame_expansion": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 1
+      },
+      "throughput_kbps": {
+        "mean": 34952533.333,
+        "std": 0,
+        "min": 34952533.333,
+        "max": 34952533.333,
+        "count": 1
+      },
+      "hash_mismatch": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 1
+      }
+    },
+    {
+      "path": "fountain",
+      "sizeLabel": "512KiB",
+      "payloadSize": 524288,
+      "dropRate": 0.3,
+      "recovery_rate": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 1
+      },
+      "frame_expansion": {
+        "mean": 2.0645,
+        "std": 0,
+        "min": 2.0645,
+        "max": 2.0645,
+        "count": 1
+      },
+      "throughput_kbps": {
+        "mean": 978605.693,
+        "std": 0,
+        "min": 978605.693,
+        "max": 978605.693,
+        "count": 1
+      },
+      "hash_mismatch": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "count": 1
+      }
+    },
+    {
+      "path": "sequential",
+      "sizeLabel": "1MiB",
+      "payloadSize": 1048576,
+      "dropRate": 0.25,
+      "recovery_rate": {
+        "mean": 0.7594,
+        "std": 0.0085,
+        "min": 0.7461,
+        "max": 0.7705,
+        "count": 5
+      },
+      "frame_expansion": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      },
+      "throughput_kbps": {
+        "mean": 70045091.6534,
+        "std": 4283385.9298,
+        "min": 66052031.496,
+        "max": 75573045.045,
+        "count": 5
+      },
+      "hash_mismatch": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      }
+    },
+    {
+      "path": "fountain",
+      "sizeLabel": "1MiB",
+      "payloadSize": 1048576,
+      "dropRate": 0.25,
+      "recovery_rate": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      },
+      "frame_expansion": {
+        "mean": 1.8994,
+        "std": 0,
+        "min": 1.8994,
+        "max": 1.8994,
+        "count": 5
+      },
+      "throughput_kbps": {
+        "mean": 922769.2018,
+        "std": 28401.8603,
+        "min": 892500.053,
+        "max": 969221.028,
+        "count": 5
+      },
+      "hash_mismatch": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "count": 5
+      }
+    },
+    {
+      "path": "sequential",
+      "sizeLabel": "2MiB",
+      "payloadSize": 2097152,
+      "dropRate": 0.25,
+      "recovery_rate": {
+        "mean": 0.7535,
+        "std": 0.0055,
+        "min": 0.748,
+        "max": 0.7612,
+        "count": 5
+      },
+      "frame_expansion": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      },
+      "throughput_kbps": {
+        "mean": 72037338.0978,
+        "std": 13427565.7106,
+        "min": 48072252.149,
+        "max": 84307618.09,
+        "count": 5
+      },
+      "hash_mismatch": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      }
+    },
+    {
+      "path": "fountain",
+      "sizeLabel": "2MiB",
+      "payloadSize": 2097152,
+      "dropRate": 0.25,
+      "recovery_rate": {
+        "mean": 1,
+        "std": 0,
+        "min": 1,
+        "max": 1,
+        "count": 5
+      },
+      "frame_expansion": {
+        "mean": 1.8828,
+        "std": 0,
+        "min": 1.8828,
+        "max": 1.8828,
+        "count": 5
+      },
+      "throughput_kbps": {
+        "mean": 844107.1194,
+        "std": 39015.0862,
+        "min": 785928.515,
+        "max": 904578.422,
+        "count": 5
+      },
+      "hash_mismatch": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "count": 5
+      }
+    }
+  ]
+}

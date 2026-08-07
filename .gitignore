@@ -1,0 +1,43 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+target/
+
+# cache
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# environment / secrets
+.env
+.env.local
+.env.*.local
+
+# python
+venv/
+.venv/
+*.pyc
+*.pyo
+
+# logs
+logs/
+*.log
+*.tmp
+*.temp
+
+# runtime data
+data/
+tmp/
+temp/
+audit-output/
+
+# chaosforge round metadata (must NOT enter project)
+score.json

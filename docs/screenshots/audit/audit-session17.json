@@ -1,0 +1,30 @@
+{
+  "manifest": {
+    "sourceSystem": "院内脱敏样例",
+    "sourceVersion": "1.0",
+    "capturedAt": "2026-08-07T00:00:00Z",
+    "templateType": "list",
+    "payloadLength": 524288,
+    "hashAlgorithm": "FNV-1a",
+    "payloadFNV": 976599214
+  },
+  "payload_sha256": "6a0391f44bb31a4be5f764f20224056fbedea13084cf1c834954bf0625ee9836",
+  "payload_fnv1a": 976599214,
+  "session_id": "17",
+  "frame_stats": {
+    "collected": 2408,
+    "deduped": 0,
+    "reordered": 2386,
+    "tamperDetected": 0,
+    "lastSeq": 3174
+  },
+  "peel_steps": [],
+  "receipts": [
+    {
+      "signedBy": "reviewer@example.org",
+      "signedAt": "2026-08-06T23:59:40.808Z",
+      "state": "signed"
+    }
+  ],
+  "created_at": "2026-08-06T23:59:40.811Z"
+}

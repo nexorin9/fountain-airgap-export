@@ -1,0 +1,9 @@
+{
+  "sourceSystem": "院内脱敏样例",
+  "sourceVersion": "1.0",
+  "capturedAt": "2026-08-07T00:00:00Z",
+  "templateType": "list",
+  "payloadLength": 1048576,
+  "hashAlgorithm": "FNV-1a",
+  "payloadFNV": 1272226158
+}

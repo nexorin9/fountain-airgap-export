@@ -1,0 +1,55 @@
+# fountain-airgap-export · docker-compose
+#
+# 飞检现场典型部署：评审员笔记本或飞检专用机，仅暴露 8443 端口。
+# - persistent samples: ./public/samples 挂为只读卷，方便现场替换脱敏样例包
+# - persistent config : ./config.yaml 挂为只读卷，方便现场微调端口 / 帧率上限
+# - persistent audit  : ./audit-output 挂为读写卷，签收后的 ZIP 落到此处供评审组拷走
+#
+# 不依赖任何外部数据库 / 缓存 / 业务系统；payload 全程在浏览器本地 + 屏幕 → 摄像头。
+
+services:
+  fountain-airgap-export:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fountain-airgap-export:0.1.0
+    container_name: fountain-airgap-export
+    restart: unless-stopped
+    ports:
+      # 仅暴露 8443；如需 HTTPS，请把 self-signed cert 经 config.yaml 注入 serve.mjs
+      - "8443:8443"
+    environment:
+      NODE_ENV: production
+      PORT: "8443"
+      # 飞检专用机常在隔离网；HTTPS 证书由 .env 或 config.yaml 注入
+      HTTPS_KEY: ${HTTPS_KEY:-}
+      HTTPS_CERT: ${HTTPS_CERT:-}
+      SAMPLES_DIR: public/samples
+      TEMPLATE_DIR: src/evidence/templates
+      MAX_BLOCK_LEN: "255"
+      MAX_FPS: "30"
+      MAX_PAYLOAD_BYTES: "2097152"
+      DROP_TOLERANCE: "0.30"
+    volumes:
+      # 脱敏样例只读挂载（飞检前由信息科预生成）
+      - ./public/samples:/app/public/samples:ro
+      # 配置只读挂载（飞检现场可微调端口 / 上限）
+      - ./config.yaml:/app/config.yaml:ro
+      # 审计包可写挂载（签收 ZIP 落到此处，评审组事后拷走）
+      - ./audit-output:/app/audit-output
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --spider --tries=1 http://127.0.0.1:8443/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    # 飞检现场网络隔离；显式关闭任何外联配置
+    network_mode: bridge
+    dns: []
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
